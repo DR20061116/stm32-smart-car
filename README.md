@@ -1,5 +1,7 @@
 # STM32F103 蓝牙循迹避障智能小车
 
+**STM32F103 Bluetooth Line-Tracking & Obstacle-Avoidance Smart Car**
+
 ![MCU](https://img.shields.io/badge/MCU-STM32F103C8T6-blue)
 ![IDE](https://img.shields.io/badge/IDE-Keil%20MDK%205-orange)
 ![Driver](https://img.shields.io/badge/Motor-TB6612-green)
