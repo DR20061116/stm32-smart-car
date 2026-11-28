@@ -1,4 +1,4 @@
-# STM32F103 蓝牙循迹避障智能小车
+# 🔥 STM32F103 蓝牙循迹避障智能小车
 
 **STM32F103 Bluetooth Line-Tracking & Obstacle-Avoidance Smart Car**
 
